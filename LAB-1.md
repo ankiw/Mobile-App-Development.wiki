@@ -1,1 +1,32 @@
-Welcome to the Mobile-App-Development wiki!
+1)Welcome Page to show about the application name and should have two buttons as follows:Sign InSign Up
+
+
+
+
+2) On clicking on Sign In button user should provide authentication details in two ways
+Manual Login
+Social Login using Facebook or Google or Twitter
+Implement Forget Password Feature
+
+
+3)On clicking on Sign Up button user 
+Should have a form to take basic information from the user.
+Takes the user to Index Page
+
+Here is the registration page once the user click on register page it will navigate to registration form after adding the detail user will go to home or index page
+
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image9.jpg]]
+
+After entering the information:
+
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image10.jpg]]
+
+
+4) IndexPageShould havebuttons like Go to Home Page,help, settings etc.(You can have more as per your imagination to make the application look more interactive and better)and should navigate to different pages when user click on these respective buttons Try to implement different layout on different pages and clean code as well.
+
+This is the home page where user can enter any text and find the output. I have also implemented home, Logout, Help page below:
+
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image4.jpg]]
+
+
+[[]]
