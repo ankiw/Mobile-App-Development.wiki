@@ -21,6 +21,22 @@
 Implement Forget Password Feature
 
 
+Manual Login
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/newimage2.jpg]]
+
+If the user are giving wrong credential the application will throw error messgae
+
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/newimage3.jpg]]
+
+
+Social Login using Facebook
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image8.jpg]]
+
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image1.jpg]]
+
+Implement Forget Password Feature
+
+
 3)On clicking on Sign Up button user 
 Should have a form to take basic information from the user.
 Takes the user to Index Page
@@ -41,4 +57,6 @@ This is the home page where user can enter any text and find the output. I have 
 [[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image4.jpg]]
 
 
-[[]]
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/newimage4.jpg]]
+
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/newimage5.jpg]]
