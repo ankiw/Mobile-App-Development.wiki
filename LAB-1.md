@@ -1,6 +1,18 @@
-1)Welcome Page to show about the application name and should have two buttons as follows:Sign InSign Up
+# **1)Welcome Page to show about the application name and should have two buttons as follows:**
+# **Sign In**
+# **Sign Up**
 
+## Below is the icon of my application named "TOPIC OF TEXT"
 
+## [[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image2.jpg]]
+
+## Here is my login page or Sign in page once click on No account yet it will navigate to Sign Up page
+
+## [[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/new_image1.jpg]]
+
+## Here is the Sign Up page
+
+## [[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/image9.jpg]]
 
 
 2) On clicking on Sign In button user should provide authentication details in two ways
