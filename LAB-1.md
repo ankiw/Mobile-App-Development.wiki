@@ -36,6 +36,10 @@
 
 ## Implement Forget Password Feature
 
+## [[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/forgot%20passwd.jpg]]
+
+## [[https://github.com/ankiw/Mobile-App-Development/blob/master/LAB-ASSIGNMENT/ASSIGNMENT1/DOCUMENTATION/forgotpwd.jpg]]
+
 
 # 3)On clicking on Sign Up button user 
 # Should have a form to take basic information from the user.
