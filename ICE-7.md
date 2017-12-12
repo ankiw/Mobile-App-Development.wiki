@@ -9,4 +9,3 @@ In Class Exercise
 [[https://github.com/ankiw/Mobile-App-Development/blob/master/ICE/Documents/calender.png]]
 [[https://github.com/ankiw/Mobile-App-Development/blob/master/ICE/Documents/calender1.png]]
 
-[[https://github.com/ankiw/Mobile-App-Development/blob/master/ICE/Documents/screencast.gif]]
