@@ -12,7 +12,10 @@ In Class Exercise
 [[https://github.com/ankiw/Mobile-App-Development/blob/master/ICE/Documents/screencast.gif]]
 
 
+Generate signed APK for the source code
 
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/ICE/Documents/keystore.PNG]]
+[[https://github.com/ankiw/Mobile-App-Development/blob/master/ICE/Documents/APK1.PNG]]
 
 
 
